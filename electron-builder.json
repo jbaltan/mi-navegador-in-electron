@@ -1,0 +1,15 @@
+{
+  "appId": "com.ejemplo.minavegador",
+  "productName": "Mi Navegador",
+  "directories": {
+    "output": "dist"
+  },
+  "win": {
+    "target": "nsis",
+    "icon": "icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}
